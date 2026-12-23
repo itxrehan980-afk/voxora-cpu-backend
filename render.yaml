@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: voxora-cpu-backend
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: CORS_ORIGINS
+        value: https://voxora-voices.netlify.app
